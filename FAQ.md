@@ -13,7 +13,7 @@ Keep the plain-text file in a cold storage (like a pendrive) for reference your 
 **4. Why Ethereum?**<br/>
 We are big fans of Ethereum and decided to start with this token, but there is a plan to add new cryptocurrencies.
 
-**5. Is there any transaction fee? What is GAS? **<br/>
+**5. Is there any transaction fee? What is GAS?**<br/>
 SPW itself does not charge any fee. Although, a small fee called GAS, is charged by the Ethereum Blockchain Protocol, in order to reward the job of miners on the process of approving transactions.
 Currently SPW sets the Gas limit to 40000 GWei (0.00004 ETH), future releases may allow user customization.
 There is a good explanation about GAS at: 
