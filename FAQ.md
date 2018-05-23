@@ -19,6 +19,8 @@ Currently SPW sets the Gas limit to 40000 GWei (0.00004 ETH), future releases ma
 There is a good explanation about GAS at: 
 https://steemit.com/ethereum/@tomshwom/ethereum-gas-how-it-works
 
-
+**6. Error trying to transfer my funds total value?**<br/>
+Probably the error is: insufficient funds for gas * price + value
+Leave some small amount for paying GAS, the Ethereum Blockchain mining fee. Usually something around 0.0001 ETH should be enough.
 
 
